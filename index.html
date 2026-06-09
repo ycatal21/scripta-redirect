@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scripta - İndir</title>
+    <script>
+        (function() {
+            var ua = navigator.userAgent || navigator.vendor || window.opera;
+            var playStore = "https://play.google.com/store/apps/details?id=com.scripta.uyap_okuyucu";
+            var appStore = "https://apps.apple.com/tr/app/id6756614788?l=tr";
+
+            if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+                window.location.replace(appStore);
+            } else if (/android/i.test(ua)) {
+                window.location.replace(playStore);
+            }
+            // Masaüstünden girenlere aşağıdaki sayfa gösterilir
+        })();
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0d1224;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container { text-align: center; padding: 40px 20px; }
+        .logo { font-size: 42px; letter-spacing: 6px; color: #dfb15b; margin-bottom: 8px; font-weight: 700; }
+        .sub { color: #94a3b8; font-size: 14px; margin-bottom: 40px; }
+        .buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 14px 28px; border-radius: 12px; text-decoration: none;
+            font-size: 15px; font-weight: 600; transition: transform 0.2s;
+        }
+        .btn:hover { transform: scale(1.05); }
+        .btn-apple { background: #fff; color: #000; }
+        .btn-google { background: #34a853; color: #fff; }
+        .btn svg { width: 24px; height: 24px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">SCRIPTA</div>
+        <div class="sub">Hukukçunun Dijital Asistanı</div>
+        <div class="buttons">
+            <a href="https://apps.apple.com/tr/app/id6756614788?l=tr" class="btn btn-apple">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                App Store
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.scripta.uyap_okuyucu" class="btn btn-google">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.78c-.03-.06-.18-.37-.18-1.22V1.44c0-.85.15-1.16.18-1.22L13.1 12 3.18 23.78zm.82-24L16 8.56l-3.16 3.17L4 .28zm0 23.44l8.84-11.45L16 15.44 4 23.72zM20.45 13.15l-3.6-2.07L13.67 12l3.18 3.07 3.6-2.07c.55-.32.55-.53 0-.85z"/></svg>
+                Google Play
+            </a>
+        </div>
+    </div>
+</body>
+</html>
